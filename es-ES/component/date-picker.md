@@ -19,7 +19,7 @@ date-picker/enter-date
 
 ## Otras mediciones
 
-You can choose week, month, year, quarter or multiple dates by extending the standard date picker component.
+Puedes seleccionar una semana, un mes, un año, un trimestre o varias fechas ampliando el componente estándar de selección de fechas.
 
 :::demo
 
@@ -47,29 +47,29 @@ date-picker/month-range
 
 :::
 
-## Year Range ^(2.8.0)
+## Rango de año ^(2.8.0)
 
-Picking a year range is supported.
+Se permite seleccionar un intervalo de años.
 
-:::demo When in range mode, the left and right panels are linked by default. If you want the two panels to switch years independently, you can use the `unlink-panels` attribute.
+:::demo Cuando está en modo rango, los paneles izquierdo y derecho están enlazados por defecto. Si desea que los dos paneles cambien los años de forma independiente, puede utilizar el atributo `unlink-panels`.
 
 date-picker/year-range
 
 :::
 
-## Quarter Range ^(2.14.5)
+## Rango trimestral ^(2.14.5)
 
-Picking a quarter range is supported.
+Se admite la selección de un rango de trimestres.
 
-:::demo Cuando está en modo rango, los paneles izquierdo y derecho están enlazados por defecto. If you want the two panels to switch years independently, you can use the `unlink-panels` attribute.
+:::demo Cuando está en modo rango, los paneles izquierdo y derecho están enlazados por defecto. Si desea que los dos paneles cambien los años de forma independiente, puede utilizar el atributo `unlink-panels`.
 
 date-picker/quarter-range
 
 :::
 
-## Single Panel ^(2.14.0)
+## Panel único ^(2.14.0)
 
-:::demo By default date picker ranges have two panels. If you want one panel set the `single-panel` attribute.
+:::demo Por defecto los rangos del selector de fecha tienen dos paneles. Si quiere un solo panel, configure el atributo `single-panel`.
 
 date-picker/single-panel
 
@@ -129,7 +129,7 @@ date-picker/custom-prefix-icon
 
 ## Contenido personalizado
 
-The content of cell can be customized, in scoped-slot you can get the cell data. Note that the custom content structure should be consistent with the default structure, otherwise style misalignment may occur.
+El contenido de la celda se puede personalizar; en scoped-slot puede obtener los datos de la celda. Ten en cuenta que la estructura del contenido personalizado debe ser coherente con la estructura predeterminada; de lo contrario, podrían producirse desajustes en el estilo.
 
 :::demo
 
@@ -137,9 +137,9 @@ date-picker/custom-content
 
 :::
 
-## Custom icon ^(2.8.0)
+## Icono personalizado ^(2.8.0)
 
-Custom icons available with slots.
+Iconos personalizados disponibles con slots.
 
 :::demo
 
@@ -178,84 +178,84 @@ Nota, el locale de la fecha y hora (nombre del mes, primer día de la semana ...
 
 ## API
 
-### Attributes
+### Atributos
 
-| Nombre                       | Descripción                                                                                                                           | Tipo                                                                                                                                                                                                                      | Default                            |
-| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
-| model-value / v-model        | binding value, if it is an `range` picker, the length of the array should be 2                                                        | ^[number] / ^[string] / ^[Date] / ^[array]`number[] \| string[] \| Date[]`                                                                                                                                              | ''                                 |
-| readonly                     | si DatePicker es solo de lectura                                                                                                      | ^[boolean]                                                                                                                                                                                                                | false                              |
-| disabled                     | si DatePicker está deshabilitado                                                                                                      | ^[boolean]                                                                                                                                                                                                                | false                              |
-| size                         | tamaño del input                                                                                                                      | ^[enum]`'' \| 'large' \| 'default' \| 'small'`                                                                                                                                                                         | —                                  |
-| editable                     | si el input es editable                                                                                                               | ^[boolean]                                                                                                                                                                                                                | true                               |
-| clearable                    | si se muestra el botón de borrado                                                                                                     | ^[boolean]                                                                                                                                                                                                                | true                               |
-| placeholder                  | placeholder en modo no rango                                                                                                          | ^[string]                                                                                                                                                                                                                 | ''                                 |
-| start-placeholder            | placeholder para el inicio de fecha en el modo rango                                                                                  | ^[string]                                                                                                                                                                                                                 | —                                  |
-| end-placeholder              | placeholder para el fin de fecha en el modo rango                                                                                     | ^[string]                                                                                                                                                                                                                 | —                                  |
-| type                         | type of the picker. `quarter`, `quarters`, and `quarterrange` are supported since ^(2.14.5)                                           | ^[enum]`'year' \| 'years' \|'month' \| 'months' \| 'date' \| 'dates' \| 'datetime' \| 'week' \| 'quarter' \| 'quarters' \| 'datetimerange' \| 'daterange' \| 'monthrange' \| 'yearrange' \| 'quarterrange'` | date                               |
-| format                       | formato en que se muestra el valor en el input                                                                                        | ^[string] see [date formats](#date-formats)                                                                                                                                                                               | YYYY-MM-DD                         |
-| popper-class                 | nombre de clase personalizada para el dropdown de DatePicker                                                                          | ^[string]                                                                                                                                                                                                                 | —                                  |
-| popper-style                 | custom style for DatePicker's dropdown                                                                                                | ^[string] / ^[object]                                                                                                                                                                                                     | —                                  |
-| popper-options               | Opción de popper personalizada ver más en [popper.js](https://popper.js.org/docs/v2/)                                                 | ^[object]`Partial<PopperOptions>`                                                                                                                                                                                   | {}                                 |
-| range-separator              | separador de rango                                                                                                                    | ^[string]                                                                                                                                                                                                                 | '-'                                |
-| default-value                | opcional, fecha por defecto del calendario                                                                                            | ^[object]`Date \| [Date, Date]`                                                                                                                                                                                          | —                                  |
-| default-time                 | opcional, el valor de la hora a usar al seleccionar el rango de fechas                                                                | ^[object]`Date \| [Date, Date]`                                                                                                                                                                                          | —                                  |
-| value-format                 | opcional, formato del valor enlazado. Si no está especificado, el valor enlazado será un objeto Date                                  | ^[string] see [date formats](#date-formats)                                                                                                                                                                               | —                                  |
-| id                           | igual que `id` en entrada nativa                                                                                                      | ^[string] / ^[array]`[string, string]`                                                                                                                                                                                    | —                                  |
-| name                         | igual que `name` en la entrada nativa                                                                                                 | ^[string] / ^[array]`[string, string]`                                                                                                                                                                                    | ''                                 |
-| unlink-panels                | desvincula los dos paneles de fecha en el selector de rango                                                                           | ^[boolean]                                                                                                                                                                                                                | false                              |
-| single-panel ^(2.14.0)       | show only one panel in range-picker                                                                                                   | ^[boolean]                                                                                                                                                                                                                | false                              |
-| prefix-icon                  | custom prefix icon component. By default, if the value of `type` is `TimeLikeType`, the value is `Clock`, else is `Calendar`          | ^[string] / ^[object]`Component`                                                                                                                                                                                          | ''                                 |
-| clear-icon                   | personaliza el componente de icono de limpieza                                                                                        | ^[string] / ^[object]`Component`                                                                                                                                                                                          | `CircleClose`                      |
-| validate-event               | si se activa la validación del formulario                                                                                             | ^[boolean]                                                                                                                                                                                                                | true                               |
-| disabled-date                | una función que determina si una fecha está desactivada con esa fecha como parámetro. Debe devolver un booleano                       | ^[Function]`(data: Date) => boolean`                                                                                                                                                                                   | —                                  |
-| shortcuts                    | un array de objetos para establecer opciones de acceso directo                                                                        | ^[array]`Array<{ text: string, value: Date \| Function }>`                                                                                                                                                         | []                                 |
-| cell-class-name              | establece nombre de clase personalizado                                                                                               | ^[Function]`(data: Date) => string`                                                                                                                                                                                    | —                                  |
-| teleported                   | si el menú desplegable del selector de fecha se teletransporta al body                                                                | ^[boolean]                                                                                                                                                                                                                | true                               |
-| empty-values ^(2.7.0)        | empty values of component, [see config-provider](./config-provider.md#empty-values-configurations)                                    | ^[array]                                                                                                                                                                                                                  | —                                  |
-| value-on-clear ^(2.7.0)      | clear return value, [see config-provider](./config-provider.md#empty-values-configurations)                                           | ^[string] / ^[number] / ^[boolean] / ^[Function]                                                                                                                                                                          | —                                  |
-| fallback-placements ^(2.8.4) | list of possible positions for Tooltip [popper.js](https://popper.js.org/docs/v2/modifiers/flip/#fallbackplacements)                  | ^[array]`Placement[]`                                                                                                                                                                                                     | ['bottom', 'top', 'right', 'left'] |
-| placement ^(2.8.4)           | position of dropdown                                                                                                                  | `Placement`                                                                                                                                                                                                               | bottom                             |
-| show-footer ^(2.10.5)        | whether to show footer where the date picker is one ^[enum]`'dates' \| 'months' \| 'years' \| 'quarters'`                          | ^[boolean]                                                                                                                                                                                                                | true                               |
-| show-confirm ^(2.11.0)       | whether to show the confirm button                                                                                                    | ^[boolean]                                                                                                                                                                                                                | true                               |
-| show-week-number ^(2.10.3)   | show the week number besides the week                                                                                                 | ^[boolean]                                                                                                                                                                                                                | false                              |
-| automatic-dropdown ^(2.11.4) | this prop decides if the date picker panel pops up when the input is focused. (The default value will be set to false in version 3.0) | ^[boolean]                                                                                                                                                                                                                | true                               |
+| Nombre                       | Descripción                                                                                                                                                                     | Tipo                                                                                                                                                                                                                      | Por defecto                        |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
+| model-value / v-model        | valor vinculante; si se trata de un selector de rango `range`, la longitud del arreglo debe ser 2.                                                                              | ^[number] / ^[string] / ^[Date] / ^[array]`number[] \| string[] \| Date[]`                                                                                                                                              | ''                                 |
+| readonly                     | si DatePicker es solo de lectura                                                                                                                                                | ^[boolean]                                                                                                                                                                                                                | false                              |
+| disabled                     | si DatePicker está deshabilitado                                                                                                                                                | ^[boolean]                                                                                                                                                                                                                | false                              |
+| size                         | tamaño del input                                                                                                                                                                | ^[enum]`'' \| 'large' \| 'default' \| 'small'`                                                                                                                                                                         | —                                  |
+| editable                     | si el input es editable                                                                                                                                                         | ^[boolean]                                                                                                                                                                                                                | true                               |
+| clearable                    | si se muestra el botón de borrado                                                                                                                                               | ^[boolean]                                                                                                                                                                                                                | true                               |
+| placeholder                  | placeholder en modo no rango                                                                                                                                                    | ^[string]                                                                                                                                                                                                                 | ''                                 |
+| start-placeholder            | placeholder para el inicio de fecha en el modo rango                                                                                                                            | ^[string]                                                                                                                                                                                                                 | —                                  |
+| end-placeholder              | placeholder para el fin de fecha en el modo rango                                                                                                                               | ^[string]                                                                                                                                                                                                                 | —                                  |
+| type                         | tipo del selector `quarter`, `quarters` y `quarterrange` son compatibles desde ^(2.14.5)                                                                                        | ^[enum]`'year' \| 'years' \|'month' \| 'months' \| 'date' \| 'dates' \| 'datetime' \| 'week' \| 'quarter' \| 'quarters' \| 'datetimerange' \| 'daterange' \| 'monthrange' \| 'yearrange' \| 'quarterrange'` | date                               |
+| format                       | formato en que se muestra el valor en el input                                                                                                                                  | ^[string] see [date formats](#date-formats)                                                                                                                                                                               | YYYY-MM-DD                         |
+| popper-class                 | nombre de clase personalizada para el dropdown de DatePicker                                                                                                                    | ^[string]                                                                                                                                                                                                                 | —                                  |
+| popper-style                 | Estilo personalizado para el menú desplegable de DatePicker                                                                                                                     | ^[string] / ^[object]                                                                                                                                                                                                     | —                                  |
+| popper-options               | Opción de popper personalizada ver más en [popper.js](https://popper.js.org/docs/v2/)                                                                                           | ^[object]`Partial<PopperOptions>`                                                                                                                                                                                   | {}                                 |
+| range-separator              | separador de rango                                                                                                                                                              | ^[string]                                                                                                                                                                                                                 | '-'                                |
+| default-value                | opcional, fecha por defecto del calendario                                                                                                                                      | ^[object]`Date \| [Date, Date]`                                                                                                                                                                                          | —                                  |
+| default-time                 | opcional, el valor de la hora a usar al seleccionar el rango de fechas                                                                                                          | ^[object]`Date \| [Date, Date]`                                                                                                                                                                                          | —                                  |
+| value-format                 | opcional, formato del valor enlazado. Si no está especificado, el valor enlazado será un objeto Date                                                                            | ^[string] see [date formats](#date-formats)                                                                                                                                                                               | —                                  |
+| id                           | igual que `id` en entrada nativa                                                                                                                                                | ^[string] / ^[array]`[string, string]`                                                                                                                                                                                    | —                                  |
+| name                         | igual que `name` en la entrada nativa                                                                                                                                           | ^[string] / ^[array]`[string, string]`                                                                                                                                                                                    | ''                                 |
+| unlink-panels                | desvincula los dos paneles de fecha en el selector de rango                                                                                                                     | ^[boolean]                                                                                                                                                                                                                | false                              |
+| single-panel ^(2.14.0)       | Mostrar solo un panel en el selector de rango.                                                                                                                                  | ^[boolean]                                                                                                                                                                                                                | false                              |
+| prefix-icon                  | componente de icono con prefijo personalizado. Por defecto, si el valor de `type` es `TimeLikeType`, el valor es `Clock`; en caso contrario, es `Calendar`                      | ^[string] / ^[object]`Component`                                                                                                                                                                                          | ''                                 |
+| clear-icon                   | personaliza el componente de icono de limpieza                                                                                                                                  | ^[string] / ^[object]`Component`                                                                                                                                                                                          | `CircleClose`                      |
+| validate-event               | si se activa la validación del formulario                                                                                                                                       | ^[boolean]                                                                                                                                                                                                                | true                               |
+| disabled-date                | una función que determina si una fecha está desactivada con esa fecha como parámetro. Debe devolver un booleano                                                                 | ^[Function]`(data: Date) => boolean`                                                                                                                                                                                   | —                                  |
+| shortcuts                    | un array de objetos para establecer opciones de acceso directo                                                                                                                  | ^[array]`Array<{ text: string, value: Date \| Function }>`                                                                                                                                                         | []                                 |
+| cell-class-name              | establece nombre de clase personalizado                                                                                                                                         | ^[Function]`(data: Date) => string`                                                                                                                                                                                    | —                                  |
+| teleported                   | si el menú desplegable del selector de fecha se teletransporta al body                                                                                                          | ^[boolean]                                                                                                                                                                                                                | true                               |
+| empty-values ^(2.7.0)        | valores vacíos del componente; [véase config-provider](./config-provider.md#empty-values-configurations)                                                                        | ^[array]                                                                                                                                                                                                                  | —                                  |
+| value-on-clear ^(2.7.0)      | limpiar valor de retorno, [ver config-provider](./config-provider.md#empty-values-configurations)                                                                               | ^[string] / ^[number] / ^[boolean] / ^[Function]                                                                                                                                                                          | —                                  |
+| fallback-placements ^(2.8.4) | lista de posibles posiciones para la ventana emergente de información [popper.js](https://popper.js.org/docs/v2/modifiers/flip/#fallbackplacements)                             | ^[array]`Placement[]`                                                                                                                                                                                                     | ['bottom', 'top', 'right', 'left'] |
+| placement ^(2.8.4)           | posición del desplegable                                                                                                                                                        | `Placement`                                                                                                                                                                                                               | bottom                             |
+| show-footer ^(2.10.5)        | si se muestra el pie de página donde se encuentra el selector de fechas, que es uno de los siguientes ^[enum]`'fechas' \| 'meses' \| 'años' \| 'trimestres'`                 | ^[boolean]                                                                                                                                                                                                                | true                               |
+| show-confirm ^(2.11.0)       | si se muestra el botón de confirmación.                                                                                                                                         | ^[boolean]                                                                                                                                                                                                                | true                               |
+| show-week-number ^(2.10.3)   | mostrar el número de la semana junto a la semana.                                                                                                                               | ^[boolean]                                                                                                                                                                                                                | false                              |
+| automatic-dropdown ^(2.11.4) | esta propiedad determina si se abre el panel de selección de fecha cuando el campo de entrada tiene el foco. (El valor por defecto se establecerá en «false» en la versión 3.0) | ^[boolean]                                                                                                                                                                                                                | true                               |
 
-### Events
+### Eventos
 
-| Nombre          | Descripción                                                           | Type                                                                                           |
-| --------------- | --------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
-| change          | triggers when user confirms the value or click outside                | ^[Function]`(val: typeof v-model) => void`                                                  |
-| blur            | se dispara cuando el input pierde el foco                             | ^[Function]`(e: FocusEvent) => void`                                                        |
-| focus           | se dispara cuando el input obtiene el foco                            | ^[Function]`(e: FocusEvent) => void`                                                        |
-| clear ^(2.7.7)  | triggers when a clear button is clicked                               | ^[Function]`() => void`                                                                     |
-| calendar-change | triggers when the calendar selected date is changed. Only for `range` | ^[Function]`(val: [Date, null \| Date]) => void`                                           |
-| panel-change    | se dispara cuando se hace clic en el botón de navegación.             | ^[Function]`(date: Date \| [Date, Date], mode: 'month' \| 'year', view?: string) => void` |
-| visible-change  | se dispara cuando el desplegable aparece/desaparece                   | ^[Function]`(visibility: boolean) => void`                                                  |
+| Nombre          | Descripción                                                                            | Tipo                                                                                           |
+| --------------- | -------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| change          | se activa cuando el usuario confirma el valor o hace clic fuera del campo.             | ^[Function]`(val: typeof v-model) => void`                                                  |
+| blur            | se dispara cuando el input pierde el foco                                              | ^[Function]`(e: FocusEvent) => void`                                                        |
+| focus           | se dispara cuando el input obtiene el foco                                             | ^[Function]`(e: FocusEvent) => void`                                                        |
+| clear ^(2.7.7)  | se activa al hacer clic en el botón de limpieza.                                       | ^[Function]`() => void`                                                                     |
+| calendar-change | se activa cuando se modifica la fecha seleccionada en el calendario. Solo para `range` | ^[Function]`(val: [Date, null \| Date]) => void`                                           |
+| panel-change    | se dispara cuando se hace clic en el botón de navegación.                              | ^[Function]`(date: Date \| [Date, Date], mode: 'month' \| 'year', view?: string) => void` |
+| visible-change  | se dispara cuando el desplegable aparece/desaparece                                    | ^[Function]`(visibility: boolean) => void`                                                  |
 
 ### Slots
 
-| Name                | Descripción                    |
-| ------------------- | ------------------------------ |
-| default             | custom cell content            |
-| range-separator     | custom range separator content |
-| prev-month ^(2.8.0) | prev month icon                |
-| next-month ^(2.8.0) | next month icon                |
-| prev-year ^(2.8.0)  | prev year icon                 |
-| next-year ^(2.8.0)  | next year icon                 |
+| Nombre              | Descripción                           |
+| ------------------- | ------------------------------------- |
+| default             | contenido personalizado de la celda   |
+| range-separator     | separador de los rangos personalizado |
+| prev-month ^(2.8.0) | icono del mes anterior                |
+| next-month ^(2.8.0) | icono del mes siguiente               |
+| prev-year ^(2.8.0)  | icono del año anterior                |
+| next-year ^(2.8.0)  | icono del año siguiente               |
 
-### Exposes
+### Expuesto
 
-| Nombre                | Descripción                    | Type                       |
-| --------------------- | ------------------------------ | -------------------------- |
-| focus                 | focus the DatePicker component | ^[Function]`() => void` |
-| blur ^(2.8.7)         | blur the DatePicker component  | ^[Function]`() => void` |
-| handleOpen ^(2.2.16)  | open the DatePicker popper     | ^[Function]`() => void` |
-| handleClose ^(2.2.16) | close the DatePicker popper    | ^[Function]`() => void` |
+| Nombre                | Descripción                                | Tipo                       |
+| --------------------- | ------------------------------------------ | -------------------------- |
+| focus                 | foco en el componente DatePicker.          | ^[Function]`() => void` |
+| blur ^(2.8.7)         | desenfocar el componente DatePicker.       | ^[Function]`() => void` |
+| handleOpen ^(2.2.16)  | Abrir la ventana emergente de DatePicker   | ^[Function]`() => void` |
+| handleClose ^(2.2.16) | cerrar la ventana emergente de DatePicker. | ^[Function]`() => void` |
 
-## Type Declarations
+## Declaraciones de tipo
 
 <details>
-  <summary>Show declarations</summary>
+  <summary>Mostrar declaraciones</summary>
 
 ```ts
 import type { Options as PopperOptions } from '@popperjs/core'

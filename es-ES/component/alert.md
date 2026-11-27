@@ -11,7 +11,7 @@ Muestra mensajes importantes como alertas.
 
 Los componentes de alertas no son elementos overlay de la página y no desaparecen automáticamente.
 
-:::demo Alert provides 5 types of themes defined by `type`, whose default value is `info`. `primary` has been added in ^(2.9.11).
+:::demo Alert proporciona 5 tipos de temas definidos por `type`, cuyo valor predeterminado es `info`. `primary` ha sido añadido en ^(2.9.11).
 
 alert/basic
 
@@ -41,7 +41,7 @@ alert/close-button
 
 Muestra un icono para mejorar la legibilidad.
 
-:::demo Setting the `show-icon` attribute displays an icon that corresponds with the current Alert type. Or use the `icon` slot to customize icon.
+:::demo Configurando el atributo `show-icon` muestra un icono que corresponde con el tipo de alerta actual. O usa el slot `icon` para personalizar el icono.
 
 alert/icon
 
@@ -49,7 +49,7 @@ alert/icon
 
 ## Centrar texto
 
-Para centrar el texto utilice el atributo `center`.
+Para centrar el texto, utilice el atributo `center`.
 
 :::demo
 
@@ -102,4 +102,4 @@ alert/icon-description
 | ------------- | ----------------------------------------- |
 | default       | contenido de la descripción de la alerta. |
 | title         | contenido del título.                     |
-| icon ^(2.9.7) | content of the alert icon.                |
+| icon ^(2.9.7) | contenido del icono de alerta.            |

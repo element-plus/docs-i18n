@@ -126,12 +126,12 @@ image/custom-progress
 
 ### Image Slots
 
-| 插槽名                                                                | 说明                                                                                      | 类型 |
-| ------------------------------------------------------------------ | --------------------------------------------------------------------------------------- | -- |
-| placeholder                                                        | 当图像尚未加载时，自定义的占位符内容                                                                      | -  |
-| error                                                              | 自定义图像加载失败的内容                                                                            | -  |
-| viewer                                                             | 当图像预览时自定义内容                                                                             | -  |
-| [\[image viewer slots\](#image-viewer-slots)](#image-viewer-slots) | when you allow big image preview, image viewer slots all can be used, except `default`. | -  |
+| 插槽名                                                                | 说明                                                                                                | 类型 |
+| ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------- | -- |
+| placeholder                                                        | 当图像尚未加载时，自定义的占位符内容                                                                                | -  |
+| error                                                              | 自定义图像加载失败的内容                                                                                      | -  |
+| viewer                                                             | custom content when image preview (it does not replace the built-in `el-image-viewer` component). | -  |
+| [\[image viewer slots\](#image-viewer-slots)](#image-viewer-slots) | when you allow big image preview, image viewer slots all can be used, except `default`.           | -  |
 
 ### Image Exposes
 

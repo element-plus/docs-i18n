@@ -1,15 +1,15 @@
 ---
-title: Anchor
-lang: en-US
+title: Ancla
+lang: es-ES
 ---
 
-# Anchor
+# Ancla
 
-Through the anchor point, you can quickly find the position of the information content on the current page.
+A través del punto de anclaje, usted puede encontrar rápidamente la posición del contenido de la información en la página actual.
 
-## Basic Usage
+## Uso Básico
 
-The most basic usage
+El uso más básico
 
 :::demo
 
@@ -17,13 +17,13 @@ anchor/basic
 
 :::
 
-## Horizontal Mode
+## Modo Horizontal
 
-Horizontally aligned anchors
+Anclajes alineados horizontalmente
 
 :::tip
 
-Horizontal Mode does not support `sub-link` slots
+Modo horizontal no soporta slots `sub-link`
 
 :::
 
@@ -33,9 +33,9 @@ anchor/horizontal
 
 :::
 
-## Scroll Container
+## Contenedor de desplazamiento
 
-Custom scroll area, use `offset` props can set anchor scroll offset, listen the `link-click` event and prevents browser default behavior then it will not change history.
+Área de desplazamiento personalizada: Utiliza la propiedad `offset` para establecer el desplazamiento de anclaje; escucha el evento `link-click` y evita el comportamiento predeterminado del navegador, de modo que no se modifique el historial.
 
 :::demo
 
@@ -43,9 +43,9 @@ anchor/scroll
 
 :::
 
-## Anchor link change
+## Cambio de enlace del anclaje
 
-Listening for anchor link change
+Escuchando el cambio de enlace del anclaje.
 
 :::demo
 
@@ -53,9 +53,9 @@ anchor/change
 
 :::
 
-## Underline type
+## Tipo de subrayado
 
-set `type="underline"` change to underline type
+Establecer `type="underline"` para cambiar al tipo de texto subrayado.
 
 :::demo
 
@@ -63,9 +63,9 @@ anchor/underline
 
 :::
 
-## Affix Mode
+## Modo de fijación
 
-Use the affix component to fix the anchor point within the page.
+Utiliza el componente affix para fijar el punto de anclaje dentro de la página.
 
 :::demo
 
@@ -73,50 +73,50 @@ anchor/affix
 
 :::
 
-## Anchor API
+## API de Anclaje
 
-### Anchor Attributes
+### Atributos del ancla
 
-| Property                                                                      | Description                                                                | Type                                                                                    | Default    |
-| ----------------------------------------------------------------------------- | -------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | ---------- |
-| container                                                                     | Scroll container.                                          | `string` \| `HTMLElement` \| `Window`                                                   | —          |
-| offset                                                                        | Set the offset of the anchor scroll.                       | `number`                                                                                | 0          |
-| bound                                                                         | The offset of the element starting to trigger the anchor.  | `number`                                                                                | 15         |
-| duration                                                                      | Set the scroll duration of the container, in milliseconds. | `number`                                                                                | 300        |
-| marker                                                                        | Whether to show the marker.                                | ^[boolean]                          | true       |
-| type                                                                          | Set Anchor type.                                           | ^[enum]`'default' \| 'underline'`   | `default`  |
-| direction                                                                     | Set Anchor direction.                                      | ^[enum]`'vertical' \| 'horizontal'` | `vertical` |
-| select-scroll-top ^(2.9.2) | Scroll whether link is selected at the top                                 | ^[boolean]                          | false      |
+| Propiedad                                                                     | Descripción                                                                              | Tipo                                                                                    | Por defecto |
+| ----------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- | ----------- |
+| container                                                                     | Contenedor de desplazamiento                                                             | `string` \| `HTMLElement` \| `Window`                                                   | —           |
+| offset                                                                        | Establece el desplazamiento del anclaje.                                 | `number`                                                                                | 0           |
+| bound                                                                         | El desplazamiento del elemento a partir del cual se activa el enlace.    | `number`                                                                                | 15          |
+| duration                                                                      | Establece la duración del desplazamiento del contenedor en milisegundos. | `number`                                                                                | 300         |
+| marker                                                                        | Si se muestra el marcador.                                               | ^[boolean]                          | true        |
+| type                                                                          | Establecer el tipo de ancla.                                             | ^[enum]`'default' \| 'underline'`   | `default`   |
+| direction                                                                     | Establecer la dirección del ancla.                                       | ^[enum]`'vertical' \| 'horizontal'` | `vertical`  |
+| select-scroll-top ^(2.9.2) | Desplazar si el enlace está seleccionado en la parte superior.           | ^[boolean]                          | false       |
 
-### Anchor Events
+### Eventos del ancla
 
-| Name   | Description                                | Type                                                                                                    |
-| ------ | ------------------------------------------ | ------------------------------------------------------------------------------------------------------- |
-| change | Callback when the step changes             | ^[Function]`(href: string) => void`                 |
-| click  | Triggered when the user clicks on the link | ^[Function]`(e: MouseEvent, href?: string) => void` |
+| Nombre | Descripción                                                         | Tipo                                                                                                    |
+| ------ | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| change | Llamada de retorno cuando cambia el step.           | ^[Function]`(href: string) => void`                 |
+| click  | Se activa cuando el usuario hace clic en el enlace. | ^[Function]`(e: MouseEvent, href?: string) => void` |
 
-### Anchor Exposes
+### Exposiciones del ancla
 
-| Name     | Description                                               | Type                                                                                    |
-| -------- | --------------------------------------------------------- | --------------------------------------------------------------------------------------- |
-| scrollTo | Manually scroll to the specific position. | ^[Function]`(href: string) => void` |
+| Nombre   | Descripción                                                       | Tipo                                                                                    |
+| -------- | ----------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| scrollTo | Desplazarse manualmente a la posición específica. | ^[Function]`(href: string) => void` |
 
-### Anchor Slots
+### Slots del ancla
 
-| Name    | Description               |
-| ------- | ------------------------- |
-| default | AnchorLink component list |
+| Nombre  | Descripción                        |
+| ------- | ---------------------------------- |
+| default | Lista de componentes de AnchorLink |
 
-### AnchorLink Attributes
+### Atributos de AnchorLink
 
-| Property | Description                                          | Type     | Default |
-| -------- | ---------------------------------------------------- | -------- | ------- |
-| title    | The text content of the anchor link. | `string` | —       |
-| href     | The address of the anchor link.      | `string` | —       |
+| Propiedad | Descripción                                         | Tipo     | Por defecto |
+| --------- | --------------------------------------------------- | -------- | ----------- |
+| title     | El texto del enlace de anclaje.     | `string` | —           |
+| href      | La dirección del enlace de anclaje. | `string` | —           |
 
-### AnchorLink Slots
+### Slots de AnchorLink
 
-| Name     | Description                                     |
-| -------- | ----------------------------------------------- |
-| default  | The content of the anchor link. |
-| sub-link | Slots for child links.          |
+| Nombre   | Descripción                                         |
+| -------- | --------------------------------------------------- |
+| default  | El contenido del enlace de anclaje. |
+| sub-link | Slots para enlaces secundarios.     |

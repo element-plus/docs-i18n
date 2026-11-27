@@ -126,12 +126,12 @@ image/custom-progress
 
 ### Image Slots
 
-| Nombre                                    | Descripción                                                                             | Tipo |
-| ----------------------------------------- | --------------------------------------------------------------------------------------- | ---- |
-| placeholder                               | contenido personalizado cuando la imagen no se ha cargado todavía.                      | -    |
-| error                                     | contenido personalizado cuando la carga de imagen falle.                                | -    |
-| viewer                                    | custom content when image preview.                                                      | -    |
-| [image viewer slots](#image-viewer-slots) | when you allow big image preview, image viewer slots all can be used, except `default`. | -    |
+| Nombre                                    | Descripción                                                                                       | Tipo |
+| ----------------------------------------- | ------------------------------------------------------------------------------------------------- | ---- |
+| placeholder                               | contenido personalizado cuando la imagen no se ha cargado todavía.                                | -    |
+| error                                     | contenido personalizado cuando la carga de imagen falle.                                          | -    |
+| viewer                                    | custom content when image preview (it does not replace the built-in `el-image-viewer` component). | -    |
+| [image viewer slots](#image-viewer-slots) | when you allow big image preview, image viewer slots all can be used, except `default`.           | -    |
 
 ### Image Exposes
 
