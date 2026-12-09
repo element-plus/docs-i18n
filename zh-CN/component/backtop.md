@@ -27,16 +27,28 @@ backtop/custom
 
 :::
 
+## 滚动容器
+
+Set `target` to a CSS selector or an `HTMLElement` to listen to the scroll event of a specific container instead of the whole document.
+
+Passing an element, for example from a template ref, is recommended. A CSS selector is only resolved again when `target` changes, so it will not follow the matched element if that element is replaced.
+
+:::demo
+
+backtop/target-element
+
+:::
+
 ## API
 
 ### Attributes
 
-| 名称                | 说明               | 类型        | 默认值 |
-| ----------------- | ---------------- | --------- | --- |
-| target            | 触发滚动的对象          | ^[string] | —   |
-| visibility-height | 滚动高度达到此参数值才出现    | ^[number] | 200 |
-| right             | 控制其显示位置，距离页面右边距  | ^[number] | 40  |
-| bottom            | 控制其显示位置，距离页面底部距离 | ^[number] | 40  |
+| 名称                | 说明                                                                     | 类型                              | 默认值 |
+| ----------------- | ---------------------------------------------------------------------- | ------------------------------- | --- |
+| target            | 触发滚动的对象 It can be a CSS selector or an HTMLElement (since ^(2.14.10)). | ^[CSSSelector] / ^[HTMLElement] | —   |
+| visibility-height | 滚动高度达到此参数值才出现                                                          | ^[number]                       | 200 |
+| right             | 控制其显示位置，距离页面右边距                                                        | ^[number]                       | 40  |
+| bottom            | 控制其显示位置，距离页面底部距离                                                       | ^[number]                       | 40  |
 
 ### Events
 

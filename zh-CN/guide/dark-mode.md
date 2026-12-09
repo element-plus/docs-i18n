@@ -33,6 +33,14 @@ import 'element-plus/theme-chalk/dark/css-vars.css'
 
 > 也可以参考我们提供的 [element-plus-vite-starter 模版](https://github.com/element-plus/element-plus-vite-starter) 例子。
 
+## Shadow DOM
+
+The [Shadow DOM stylesheet](./theming.md#shadow-dom) includes dark mode. Toggle the `dark` class on the host element, the element that owns the shadow root.
+
+For dark mode overrides, add a stylesheet after it inside the shadow root and use `:host(.dark)`.
+
+With the regular stylesheet in the shadow root, components can inherit dark variables from page ancestors. Use the Shadow DOM stylesheet and the host's `dark` class to apply component-specific dark styles inside the shadow root.
+
 ## 自定义变量
 
 ### 通过 CSS
