@@ -23,9 +23,9 @@ image/placeholder
 
 :::
 
-## Viewer Placeholder ^(2.14.8)
+## 预览占位内容 ^(2.14.8)
 
-:::demo Custom placeholder content when the preview image hasn't loaded yet by `slot = viewer-placeholder`.
+:::demo 可通过 `slot = viewer-placeholder` 自定义预览图片尚未加载完成时的占位内容。
 
 image/viewer-placeholder
 
@@ -126,12 +126,12 @@ image/custom-progress
 
 ### Image Slots
 
-| 插槽名                                                                | 说明                                                                                                | 类型 |
-| ------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------- | -- |
-| placeholder                                                        | 当图像尚未加载时，自定义的占位符内容                                                                                | -  |
-| error                                                              | 自定义图像加载失败的内容                                                                                      | -  |
-| viewer                                                             | custom content when image preview (it does not replace the built-in `el-image-viewer` component). | -  |
-| [\[image viewer slots\](#image-viewer-slots)](#image-viewer-slots) | when you allow big image preview, image viewer slots all can be used, except `default`.           | -  |
+| 插槽名                                                                | 说明                                                                                      | 类型 |
+| ------------------------------------------------------------------ | --------------------------------------------------------------------------------------- | -- |
+| placeholder                                                        | 当图像尚未加载时，自定义的占位符内容                                                                      | -  |
+| error                                                              | 自定义图像加载失败的内容                                                                            | -  |
+| viewer                                                             | 图片预览时显示自定义内容（它不会替换内置的 `el-image-viewer` 组件）。                                            | -  |
+| [\[image viewer slots\](#image-viewer-slots)](#image-viewer-slots) | when you allow big image preview, image viewer slots all can be used, except `default`. | -  |
 
 ### Image Exposes
 
